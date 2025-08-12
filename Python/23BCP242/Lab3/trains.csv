@@ -1,0 +1,11 @@
+Train ID,Train Name,Source Station,Destination Station,Total Seats,Fare per Seat
+T101,Express Line,Ahmedabad,Mumbai,190,550
+T102,Coastal Runner,Chennai,Kolkata,175,600
+T103,Desert Eagle,Jaipur,Jodhpur,135,400
+T104,Mountain Queen,Dehradun,Shimla,116,450
+T105,Southern Breeze,Bengaluru,Hyderabad,152,500
+T106,Northern Star,Delhi,Amritsar,189,480
+T107,Eastern Wave,Patna,Guwahati,163,530
+T108,Western Arrow,Surat,Rajkot,134,420
+T109,Valley Express,Jammu,Srinagar,127,460
+T110,River Cruiser,Varanasi,Allahabad,106,390

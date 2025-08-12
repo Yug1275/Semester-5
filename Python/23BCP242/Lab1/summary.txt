@@ -1,0 +1,8 @@
+Total Reviews Processed: 200
+Valid Reviews: 196
+Invalid Reviews: 4
+
+Top 3 Products:
+1. Product ID: JWCXEG4N9P, Average Rating: 5.00
+2. Product ID: ZDLLQDAKBW, Average Rating: 5.00
+3. Product ID: KYJIT21NQD, Average Rating: 5.00
